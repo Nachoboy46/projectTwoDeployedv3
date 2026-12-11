@@ -1,0 +1,111 @@
+section{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    align-items: stretch;
+}
+
+.tab{
+    flex-direction: column;
+    align-items: center;
+}
+
+#decks-tab > form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: min(100% - 30px, 500px);
+}
+
+.deck-results-region{
+    width: 100%;
+    display: block;
+}
+
+img{
+    width:250px;
+    border-radius: 10px;
+}
+
+.mtg-card, .mtg-deck-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:1px;
+    padding:10px;
+    background-color: aqua;
+    border-width: 4px;
+    border-style: solid;
+    border-color: black;
+    width: 300px;
+    min-height: 500px;
+    border-radius: 10px;
+}
+
+.mtg-card-preview{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:1px;
+    padding:3px;
+    background-color: aqua;
+    border-width: 4px;
+    border-style: solid;
+    border-color: black;
+    width: 300px;
+    min-height: 10px;
+    border-radius: 10px;
+}
+
+.tab[hidden] {
+  display: none;
+}
+
+.tab-button[aria-selected="true"]{
+    background-color: red;
+}
+
+.loader{
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #3498db;
+    border-radius: 50px;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite; /* Spinning witchcraft */
+    
+}
+
+@keyframes spin { /* more witchcraft */
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.deck{
+    position: relative;
+    left: calc(50% - 50vw);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100vw;
+}
+
+.mtg-card-preview {
+    position: relative;
+}
+
+.mtg-full-card {
+    position: absolute;
+    top: 0;
+    left: calc(100% + 12px); /* place it just to the preview's right */
+    z-index: 1;
+
+    
+}
